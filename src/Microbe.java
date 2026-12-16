@@ -1,4 +1,3 @@
-// Amina Shamshidinova, IT-2602
 public class Microbe {
     private String name;
     private final String species;
